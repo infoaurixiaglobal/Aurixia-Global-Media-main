@@ -163,6 +163,24 @@ export const SERVICES = [
       "Cross-device deployment and analytics",
     ],
   },
+  {
+    id: "digital-twin-ai",
+    icon: "twin-ai",
+    title: "Digital Twin & AI Solutions",
+    short: "Connect real-world operations to intelligent digital models.",
+    tagline: "Understand more. Predict what’s next.",
+    body: "We build digital twin and AI solutions that help teams understand assets, processes and customer experiences in real time. From interactive 3D models connected to operational data to AI-powered insights and workflows, we bring the right data together to support better decisions.",
+    stat: "Real-time",
+    statLabel: "Operational data connected to digital experiences",
+    items: [
+      "Digital twin strategy and use-case discovery",
+      "Interactive 3D models and operational dashboards",
+      "IoT, sensor, ERP and business-system integrations",
+      "AI-powered analytics, forecasting and insights",
+      "Custom AI assistants and workflow automation",
+      "Deployment, monitoring and ongoing optimisation",
+    ],
+  },
 ];
 
 export const PROCESS = [
@@ -287,4 +305,4 @@ export const TESTIMONIALS = [
   { quote: "The rebrand changed how retailers see us. We went from 'local label' to shelf-ready in under two months.", name: "Co-founder", org: "Wellness Brand" },
 ];
 
-export const MARQUEE = ["SEO", "Performance Marketing", "Social Media", "Content Strategy", "Brand Identity", "Web & Analytics", "Web Development", "App Development", "AR & VR Experiences", "Growth Strategy"];
+export const MARQUEE = ["SEO", "Performance Marketing", "Social Media", "Content Strategy", "Brand Identity", "Web & Analytics", "Web Development", "App Development", "AR & VR Experiences", "Digital Twin & AI", "Growth Strategy"];

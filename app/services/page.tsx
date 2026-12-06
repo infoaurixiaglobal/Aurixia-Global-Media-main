@@ -5,7 +5,7 @@ import CtaBand from "@/components/CtaBand";
 import { Reveal, SplitText } from "@/components/Reveal";
 import { SERVICES } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Services", description: "SEO, performance marketing, social media, content, brand identity, web analytics, web development, app development and AR/VR experiences from a Delhi NCR growth agency." };
+export const metadata: Metadata = { title: "Services", description: "SEO, performance marketing, social media, content, brand identity, web analytics, web and app development, AR/VR experiences, and digital twin AI solutions from a Delhi NCR growth agency." };
 
 export default function Services() {
   return (
