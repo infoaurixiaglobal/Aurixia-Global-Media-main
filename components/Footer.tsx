@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="foot-grid">
           <div>
             <Image className="footer-logo" src="/logo-crop.jpg" alt="Aurixia Global Media" width={900} height={640} />
-            <p>Ideas that move brands forward. Digital marketing built for brands that refuse to blend in.</p>
+            <p>Turning digital ideas into meaningful experiences. A technology and marketing agency in Delhi NCR, India — science, craft and ownership in everything we build.</p>
           </div>
           <div>
             <h5>Navigate</h5>
@@ -50,7 +50,7 @@ export default function Footer() {
         </div>
         <div className="foot-bottom">
           <span>© {new Date().getFullYear()} Aurixia Global Media. All rights reserved.</span>
-          <span>New Delhi · Digital Marketing Agency</span>
+          <span>Delhi NCR, India · Technology &amp; Marketing Agency</span>
         </div>
       </div>
     </footer>

@@ -3,7 +3,7 @@ import { useState } from "react";
 import Icon from "./Icons";
 import { CASES } from "@/lib/data";
 
-const CATS = ["All", "SEO", "Performance Marketing", "Social Media", "Brand Identity", "Content"];
+const CATS = ["All", "Immersive Experiences", "Applied AI", "Mobile Experiences"];
 
 export default function CaseList() {
   const [cat, setCat] = useState("All");
@@ -35,7 +35,7 @@ export default function CaseList() {
               <div className="tags">{c.tags.map((t) => <span key={t}>{t}</span>)}</div>
             </div>
             <div className="case-res">
-              <h6>Results</h6>
+              <h6>Focus</h6>
               {c.results.map(([n, l]) => <div key={l}><b>{n}</b><span>{l}</span></div>)}
             </div>
           </article>

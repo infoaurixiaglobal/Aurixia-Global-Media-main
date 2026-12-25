@@ -38,7 +38,7 @@ export default function Process() {
       </div>
       <div>
         <div className="panel">
-          <div className="panel-title">Channel mix</div>
+          <div className="panel-title">Our process</div>
           <div className="donut-wrap">
             <div className="donut">
               <svg viewBox="0 0 200 200">
@@ -71,9 +71,9 @@ export default function Process() {
           </div>
         </div>
         <div className="panel">
-          <div className="panel-title">Conversion funnel</div>
+          <div className="panel-title">From idea to impact</div>
           <div className="funnel">
-            {[["Awareness", "100%", "#C5A042"], ["Interest", "78%", "#d1b05d"], ["Consideration", "56%", "#dcc07d"], ["Conversion", "34%", "#e3cfa0"]].map(([l, w, c]) => (
+            {[["Discover", "100%", "#C5A042"], ["Strategize", "82%", "#d1b05d"], ["Build", "64%", "#dcc07d"], ["Launch & Scale", "46%", "#e3cfa0"]].map(([l, w, c]) => (
               <div key={l} className="funnel-row" style={{ ["--w" as string]: w, ["--c" as string]: c }}>{l}</div>
             ))}
           </div>

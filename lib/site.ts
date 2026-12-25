@@ -1,6 +1,6 @@
 export const SITE = {
   email: "info@aurixiaglobalmedia.com",
-  phone: "+91 8929093251",
+  phone: "+91 89290 93251",
   phoneHref: "tel:+918929093251",
   instagram: "https://www.instagram.com/aurixiaglobalmedia4/",
   linkedin: "https://www.linkedin.com/company/aurixia-global-media/",
